@@ -1,3 +1,4 @@
+* 2014-04-18 First commit of uasyncio: https://github.com/micropython/micropython-lib/commit/80cea91b984853a6aeea0ccef517d0c556b1641a
 * 2014-04-25 Criticism of asyncio's design where native coroutines are "2nd class" and forced being wrapped in "Task" objects with Future-like interface: https://groups.google.com/d/msg/python-tulip/zfMQIUcIR-0/XDGEfWdCkpgJ
 * 2015-04-20 uasyncio adds StreamWriter.write() as a coroutine method: https://github.com/micropython/micropython-lib/commit/02daa74b245867dff5d51abb70ce89a9cfefa1e5
 * 2015-06-01 uasyncio renamed StreamWriter.write() to StreamWriter.awrite() to emphasize different semantics from asyncio: https://github.com/micropython/micropython-lib/commit/d0d2810b0cf940ee56e246a9ce9ffffc866229f0
