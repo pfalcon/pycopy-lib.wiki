@@ -1,3 +1,9 @@
+
+The recommended way(s) are described in https://pycopy.readthedocs.io/en/latest/reference/packages.html
+
+Content below is historical.
+
+
 ## Installing on GNU/Linux
 On a GNU/Linux system you can install the micropython-lib packages to the default location `~/.micropython/lib` using the command `make install`. By default, all available packages will be installed. `make install` also accepts the following optional parameters (both can be used at the same time).
 * To install a specific module, use `make install MOD=<module>`
