@@ -1,4 +1,4 @@
-This is placeholder for contributor guidelines.
+These are WIP contributor guidelines.
 
 1. Golden rule: Please do "git log"/"git log -p" and follow the same approach with your changes. Some specifics:
 2. One changed module/package per commit.
