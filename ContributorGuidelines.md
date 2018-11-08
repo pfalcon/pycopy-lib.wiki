@@ -1,6 +1,6 @@
 These are WIP contributor guidelines.
 
-1. Golden rule: Please do "git log"/"git log -p" and follow the same approach with your changes. Some specifics:
+1. **Golden rule: Please do "git log"/"git log -p" and follow the same approach with your changes.** Some specifics:
 2. One changed module/package per commit.
 3. One logical change per commit. E.g., adding new method vs changing formatting should be 2 separate commits.
 4. Every commit message starts with "&lt;module&gt;: "
