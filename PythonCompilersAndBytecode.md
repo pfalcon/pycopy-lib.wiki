@@ -1,4 +1,5 @@
 http://compilers.pydata.org/ (Last updated: 2013)
+https://www.python.org/community/sigs/retired/compiler-sig/
 
 Compilers
 =========
@@ -8,3 +9,4 @@ Compilers
   * ftp://ftp.grnet.gr/mirror/python/pycon/dc2004/papers/1/presentation.pdf
   * http://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.95.3786
 * 2006 Shedskin https://github.com/shedskin/shedskin - Written in: Python, compiles to: C++, compiles what: Python subset, AOT
+* 2016 P2C (capitals!) https://github.com/allrod5/P2C - Written in: C++, compiles to: C++. 65 commits, no tests.
