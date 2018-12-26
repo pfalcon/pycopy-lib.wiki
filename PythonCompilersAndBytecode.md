@@ -11,4 +11,5 @@ Compilers
   * http://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.95.3786
 * 2006 Shedskin https://github.com/shedskin/shedskin - Written in: Python, compiles to: C++, compiles what: Python subset, AOT
 * 2012 Tutorial on compiling trivial Python AST experessions using LLVM: http://blog.christianperone.com/2012/08/genetic-programming-and-a-llvm-jit-for-restricted-python-ast-expressions/
+* 2013 LLPython http://www.llvmpy.org/llvmpy-doc/0.12.7/doc/llpython/index.html - Python dialect/subset that maps directly to LLVM code
 * 2016 P2C (capitals!) https://github.com/allrod5/P2C - Written in: C++, compiles to: C++. 65 commits, no tests.
