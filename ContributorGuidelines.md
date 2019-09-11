@@ -7,8 +7,8 @@ These are WIP contributor guidelines.
 5. Package version, dependencies, etc. info is tracked using `metadata.txt` file (from which `setup.py` is auto-generated). Changes to `metadata.txt` almost always should be a separate commit. (The idea is to keep code vs metadata changes separate, to minimize patch noise.) It's ok to omit `metadata.txt` changes for package version increase. But if you e.g. change dependencies, please include related changes in a separate commit.
 6. Name something `test_*.py` only if it's a real unittest (which will checks results itself and will fail if there's error). Otherwise if a human should check test results, name it `example_*.py`.
 7. We follow PEP8, except for over-tight line length limits. Lines up to 90 chars are OK. If there're good reasons, a line can be longer (consider 132 to be hard limit).
-8. For new modules written, please use `""` as string delimiters. 
-9. Beyond that, follow the style of the surrounding code. For example, if literal strings in a module/function use doublequotes `""`, use that. If singlequotes `''`, use that. (Doublequotes is the default style, per above.)
+8. For new modules written, please use `""` as string delimiters (double-quotes, not single-quotes `''`). 
+9. Beyond that, follow the style of the surrounding code. For example, if literal strings in a module/function use double-quotes `""`, use that. If single-quotes `''`, use that. (Double-quotes is the default style, per above.)
 
 When porting a module from CPython or other 3rd-party source:
 
